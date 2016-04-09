@@ -5,7 +5,7 @@
 *Sergio Martín - April 2016*
 
 
-> #####"I've learned to build a test enviroment for Android aplications" 
+> #####"I've learned to build a test enviroment for Android applications" 
 
 *Iñigo Gascón - April 2016*
 
