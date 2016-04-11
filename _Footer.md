@@ -1,1 +1,1 @@
-![WhatToWatch](https://github.com/Santi-7/UNIZAR-30226-2016-01/blob/master/app/src/main/res/mipmap-hdpi/ic_launcher.png)
+<center> ![WhatToWatch](https://github.com/Santi-7/UNIZAR-30226-2016-01/blob/master/app/src/main/res/mipmap-hdpi/ic_launcher.png) What to watch © 2016 </center>
