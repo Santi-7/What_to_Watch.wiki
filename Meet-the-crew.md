@@ -1,13 +1,13 @@
 #Meet the crew
 
-[[res/profile_photos/Santi.jpg]] Santiago Gil
+[[res/profile_photos/Santi.png]] Santiago Gil
 
-[[res/profile_photos/Iñigo.jpg]] Iñigo Gascón
+[[res/profile_photos/Iñigo.png]] Iñigo Gascón
 
 [[res/profile_photos/Galindo.png]] Miguel Galindo
 
-[[res/profile_photos/Sergio.jpg]] Sergio Martín
+[[res/profile_photos/Sergio.png]] Sergio Martín
 
-[[res/profile_photos/Lorenzo.jpg]] Lorenzo Cativiela
+[[res/profile_photos/Lorenzo.png]] Lorenzo Cativiela
 
 
