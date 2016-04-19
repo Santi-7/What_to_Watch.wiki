@@ -40,18 +40,20 @@ adsfashe
    
 ##Miguel Galindo 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Galindo.png">
-casdfasd  
-asdfadsgasdg  
-adsfashe  
-casdfasd  
-asdfadsgasdg  
-adsfashe 
-casdfasd  
-asdfadsgasdg  
-adsfashe
-casdfasd  
-asdfadsgasdg  
-adsfashe   
+I'm the **chief in development** for this project, my role consisting mostly
+ in managing how the app is developed and developing it.
+
+Personally I'm a hard working individual that does all that's necessary 
+to achieve my goals. The way those goals are achieved tend to be the 
+simplest and most direct so as to not lose any time doing useless work.
+
+I am currently a third year undergraduate studying **Computer Engineering**
+at the University of Zaragoza. After I get my degree I'll go where the 
+wind takes me whether that's studying a Master's degree or not is yet to be set.
+
+In my free time I currently work in simple personal programming projects 
+and enjoy the company of my friends in quiet environments (basically,
+away from night clubs and bars).
 
 ##Sergio Martín 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Sergio.png">
