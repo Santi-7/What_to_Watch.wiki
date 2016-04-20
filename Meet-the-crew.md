@@ -16,7 +16,7 @@ degree and then to doctorate. In these three years I've acquired a lot of
 experience by taking part in various projects, about which you can find out
 in my [LinkedIn profile](https://es.linkedin.com/in/santiagogilbegue).
 
-In my free time I like to practice sports, especially, team sports. I've played
+In my free time I like to practice sports, especially, team sports. I've been playing
 basketball for 15 years. What I like of it, is the support and understanding
 that you must have with the team. The more understanding with the team you have,
 the better the team will play. Thus, I like to apply this fact professionally, and
