@@ -25,18 +25,21 @@ a powerful team that I gladly lead.
    
 ##Iñigo Gascón 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Iñigo.png">
-casdfasd  
-asdfadsgasdg  
-adsfashe  
-casdfasd  
-asdfadsgasdg  
-adsfashe 
-casdfasd  
-asdfadsgasdg  
-adsfashe
-casdfasd  
-asdfadsgasdg  
-adsfashe 
+I'm the **test manager** for this project, so I'm in charge of designing, developing 
+and executing the tests for this app, as well as managing some of my teammates
+who are also involved in the testing stage.
+
+I consider myself someone easy to deal with and a trustworthy person.
+I'm not the hardest worker you'll ever meet, but I always get my job done.
+
+I am currently a third year undergraduate studying **Computer Engineering**
+at the University of Zaragoza. I still don't know where I'll go after
+getting my degree, but I would like to continue studying doing some
+Master's degree, Odin knows which one.
+
+In my free time I manage a non-official Internet-based comic-book 
+translating and lettering group, in which I also take parte 
+translating and checking others translations.
    
 ##Miguel Galindo 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Galindo.png">
