@@ -5,7 +5,7 @@
 I'm the **director** of this project, and my role consists of leading the team. 
  
 Personally, I consider myself an **ambitious person**, and like to
-overcome any challenge I pose. I also like solving these challenge
+overcome any challenge I pose. I also like solving these challenges
 the best way I can, searching for a good, **efficient** and aesthetically
 pleasing solution if it proceeds. But above everything else,
 I'm good at **taking fast decisions**, when any task must be prioritized.
