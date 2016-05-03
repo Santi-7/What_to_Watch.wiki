@@ -60,18 +60,24 @@ away from night clubs and bars).
 
 ##Sergio Martín 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Sergio.png">
-casdfasd  
-asdfadsgasdg  
-adsfashe  
-casdfasd  
-asdfadsgasdg  
-adsfashe 
-casdfasd  
-asdfadsgasdg  
-adsfashe
-casdfasd  
-asdfadsgasdg  
-adsfashe   
+I'm the **setup engineer** for this project. My role on the team is to ensure 
+maximum comfort to the development team deploying and configuring the 
+infrastructure work. Thanks to that we accelerate the implementation process and
+facilitate management processes. I'm also dedicated to keep the wiki and document 
+the team's progress
+
+I consider myself a collaborative person. I am constantly looking for the 
+organization and order in projects to improve as a team.
+
+I am currently a third year undergraduate studying **Software Engineering**
+at the University of Zaragoza. My prospects are working on large projects 
+leading small teams. I believe in the power of information technology to make 
+life easier for people and guarantee their rights.
+
+In my spare time I work as camp instructor, musician, film critic, activist, photographer, 
+writer and any other activity that allows me to fulfill myself and share my ideas 
+with the public. The rest of the time I devote myself to learn about any field 
+of knowledge from physics and philosophy to nutrition and history.
 
 ##Lorenzo Cativiela 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Lorenzo.png">
