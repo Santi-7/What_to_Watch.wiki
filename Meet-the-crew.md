@@ -81,15 +81,10 @@ of knowledge from physics and philosophy to nutrition and history.
 
 ##Lorenzo Cativiela 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Lorenzo.png">
-casdfasd  
-asdfadsgasdg  
-adsfashe  
-casdfasd  
-asdfadsgasdg  
-adsfashe 
-casdfasd  
-asdfadsgasdg  
-adsfashe
-casdfasd  
-asdfadsgasdg  
-adsfashe 
+I'm the **quality control manager**, my role is to ensure that our application meets the required quality goals.
+
+I consider myself a critical thinker, trying to look at things from other perspective.
+
+ I am currently a third year undergraduate studying Computer Engineering at the University of Zaragoza.
+
+In my spare time you'll find me listening to music, hanging out, or looking at my PC screen.
