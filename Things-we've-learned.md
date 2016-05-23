@@ -25,4 +25,8 @@
 
 ***
 
+> #####"To manage correctly a team it's not as simple as it appears. It requires several aptitudes such as leadership, which I have improved in this project." 
+[[res/profile_photos/Santi_small.png]]
+*Santiago Gil - April 2016*
+
 ####*"The beautiful thing about learning is nobody can take it away from you." - BB King*
