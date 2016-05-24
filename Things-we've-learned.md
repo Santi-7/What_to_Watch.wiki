@@ -29,6 +29,8 @@
 [[res/profile_photos/Santi_small.png]]
 *Santiago Gil - April 2016*
 
+***
+
 > #####"Working in a team has taught me that, although everybody has his own way of doing things, adapting to the team is the best way to get the job done." 
 [[res/profile_photos/Lorenzo_small.png]]
 Lorenzo Cativiela - April 2016
