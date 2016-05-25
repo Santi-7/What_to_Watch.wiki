@@ -35,4 +35,10 @@
 [[res/profile_photos/Lorenzo_small.png]]
 Lorenzo Cativiela - April 2016
 
+***
+
+> #####"I've learned the importance of working with a system that allows the team to sync the project seamlessly and control versions such as GitHub." 
+[[res/profile_photos/Galindo_small.png]]
+*Miguel Galindo - April 2016*
+
 ####*"The beautiful thing about learning is nobody can take it away from you." - BB King*
