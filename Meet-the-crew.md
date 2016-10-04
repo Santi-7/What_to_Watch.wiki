@@ -30,7 +30,7 @@ and executing the tests for this app, as well as managing some of my teammates
 who are also involved in the testing stage.
 
 I consider myself someone easy to deal with and a trustworthy person.
-I'm not the hardest worker you'll ever meet, but I always get my job done.
+I always give my best and I ever get my job done.
 
 I am currently a third year undergraduate studying **Computer Engineering**
 at the University of Zaragoza. I still don't know where I'll go after
@@ -38,7 +38,7 @@ getting my degree, but I would like to continue studying doing some
 Master's degree, Odin knows which one.
 
 In my free time I manage a non-official Internet-based comic-book 
-translating and lettering group, in which I also take parte 
+translating and lettering group, in which I also take part 
 translating and checking others translations.
    
 ##Miguel Galindo 
