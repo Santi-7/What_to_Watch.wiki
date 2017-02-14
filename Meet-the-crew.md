@@ -24,7 +24,7 @@ make a team out of a group of to be software engineers. As such, What to Watch, 
 a powerful team that I gladly lead.
    
 ##Iñigo Gascón 
-<img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Iñigo.png">
+<img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Inigo.png">
 I'm the **test manager** for this project, so I'm in charge of designing, developing 
 and executing the tests for this app, as well as managing some of my teammates
 who are also involved in the testing stage.
