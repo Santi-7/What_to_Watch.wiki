@@ -1,6 +1,6 @@
-#Meet the crew
+# Meet the crew
 
-##Santiago Gil 
+## Santiago Gil 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Santi.png">
 I'm the **director** of this project, and my role consists of leading the team. 
  
@@ -23,7 +23,7 @@ the better the team will play. Thus, I like to apply this fact professionally, a
 make a team out of a group of to be software engineers. As such, What to Watch, is
 a powerful team that I gladly lead.
    
-##Iñigo Gascón 
+## Iñigo Gascón 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Inigo.png">
 I'm the **test manager** for this project, so I'm in charge of designing, developing 
 and executing the tests for this app, as well as managing some of my teammates
@@ -41,7 +41,7 @@ In my free time I manage a non-official Internet-based comic-book
 translating and lettering group, in which I also take part 
 translating and checking others translations.
    
-##Miguel Galindo 
+## Miguel Galindo 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Galindo.png">
 I'm the **chief in development** for this project, my role consisting mostly
  in managing how the app is developed and developing it.
@@ -58,7 +58,7 @@ In my free time I currently work in simple personal programming projects
 and enjoy the company of my friends in quiet environments (basically,
 away from night clubs and bars).
 
-##Sergio Martín 
+## Sergio Martín 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Sergio.png">
 I'm the **setup engineer** for this project. My role on the team is to ensure 
 maximum comfort to the development team deploying and configuring the 
@@ -79,7 +79,7 @@ writer and any other activity that allows me to fulfill myself and share my idea
 with the public. The rest of the time I devote myself to learn about any field 
 of knowledge from physics and philosophy to nutrition and history.
 
-##Lorenzo Cativiela 
+## Lorenzo Cativiela 
 <img align="left" src="https://github.com/Santi-7/UNIZAR-30226-2016-01/wiki/res/profile_photos/Lorenzo.png">
 I'm the **quality control manager**, my role is to ensure that our application meets the required quality goals.
 
